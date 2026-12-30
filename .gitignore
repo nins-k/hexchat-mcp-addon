@@ -1,0 +1,12 @@
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Bridge runtime config / secrets (lives in %APPDATA%\HexChat normally)
+mcp_bridge.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
